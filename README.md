@@ -40,3 +40,9 @@ I build practical software across machine-learning workflows, data pipelines, an
 ## Technologies
 
 Python | C++ | JavaScript | SQL | FastAPI | Flask | React | SQLite | PostgreSQL | Triton | Mocha/Chai | GTFS
+
+## GitHub Activity
+
+<picture>
+  <img src="/github-metrics.svg" alt="GitHub activity, language, and contribution charts" width="100%">
+</picture>
