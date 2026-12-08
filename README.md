@@ -1,48 +1,70 @@
-# Suchith Gali
+<div align="center">
 
-**Software engineer focused on ML systems, backend testing, and full-stack applications.**
+# Hi, I'm Suchith Gali 👋
 
-I build practical software across machine-learning workflows, data pipelines, and user-facing products. I am open to software engineering opportunities.
+**Software Engineer | ML Systems | Backend | Full-Stack**
 
-## Experience
+I build practical software across machine-learning workflows, data pipelines, and user-facing products.
 
-### Software Engineering Intern - Unsloth AI, CodeDay Labs
-*Jun 2025 - Aug 2025*
+[![GitHub](https://img.shields.io/badge/GitHub-suchithgali-181717?style=for-the-badge&logo=github)](https://github.com/suchithgali)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Suchith_Gali-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/suchith-gali/)
+
+</div>
+
+## 🚀 What I build
+
+- Multimodal and generative AI workflows
+- Fast, tested backend APIs and data pipelines
+- Full-stack applications that solve real-world problems
+- Reliable developer tooling and software infrastructure
+
+## 🧰 Technologies
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://isocpp.org)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
+[![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
+[![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://sqlite.org)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org)
+
+## 💼 Experience
+
+### Software Engineering Intern — Unsloth AI, CodeDay Labs
+**Jun 2025 - Aug 2025**
 
 - Integrated 4-bit quantization into Qwen2.5-VL 7B multimodal workflows, reducing GPU memory use by 70% while preserving model accuracy.
-- Integrated optimized Triton kernels into multimodal inference workflows, achieving 2x faster inference and removing the need for multi-GPU clusters.
-- Built a video ingestion pipeline with dynamic 1-8 FPS frame sampling and resolution scaling, reducing high-definition video preprocessing overhead by 80%.
-- [Read about implementing video inference for Unsloth AI](https://www.linkedin.com/pulse/implementing-video-inference-unsloth-ai-suchith-gali-cev8c/).
+- Integrated optimized Triton kernels, achieving 2× faster inference and removing the need for multi-GPU clusters.
+- Built a video ingestion pipeline with dynamic 1-8 FPS frame sampling and resolution scaling, reducing preprocessing overhead by 80%.
+- [Read: Implementing video inference for Unsloth AI](https://www.linkedin.com/pulse/implementing-video-inference-unsloth-ai-suchith-gali-cev8c/)
 
-### Software Engineering Intern - Open Energy Dashboard, CodeDay Labs
-*Oct 2024 - Nov 2024*
+### Software Engineering Intern — Open Energy Dashboard, CodeDay Labs
+**Oct 2024 - Nov 2024**
 
-- Built JavaScript REST API integration tests with Mocha and Chai, accelerating test cycles by 3x across 75 days of time-series telemetry.
+- Built JavaScript REST API integration tests with Mocha and Chai, accelerating test cycles by 3× across 75 days of telemetry.
 - Automated comparisons against reference CSV data for 7,000+ interval readings, reducing manual reconciliation time by 80%.
-- Added regression tests for daily energy aggregations across unit types and date ranges, reducing downstream reporting defects by more than 90%.
+- Added regression tests for daily energy aggregations, reducing downstream reporting defects by more than 90%.
 - [Open Energy Dashboard](https://github.com/OpenEnergyDashboard/OED)
 
-## Selected Projects
+## 🛠️ Featured Projects
 
-### Warehouse Inventory Reconciliation - UC Merced Capstone
-*Technical Lead & Full-Stack Developer | 2026*
+### [Warehouse Inventory Reconciliation](https://github.com/suchithgali)
+**UC Merced Capstone · Technical Lead & Full-Stack Developer · 2026**
 
-- Built a Dockerized FastAPI and SQLite pipeline to parse and reconcile 50,000 pallet records in 235 ms.
-- Added coordinate-to-rack validation, filtered barcode reads below 99% confidence, and deduplicated scans within a 10-second window.
-- Developed a path-normalization service generating 62 waypoints across 50 stops and 100 rack-level passes in under 5 ms.
+Dockerized FastAPI and SQLite pipeline that parses and reconciles 50,000 pallet records in 235 ms, with barcode-confidence filtering, coordinate-to-rack validation, scan deduplication, and a normalized route across 50 stops.
 
 ### [CatTracks Transit Planner](https://github.com/suchithgali/CatTracksWebsite)
-*2026 | [Live demo](https://cat-tracks-website.vercel.app)*
+**2026 · [Live demo](https://cat-tracks-website.vercel.app)**
 
-- Built a Merced County transit planner combining GTFS schedules, walking connections, schedule-aware routing, address geocoding, and road-route geometry.
-- Current web application: Flask backend with a React and Leaflet planner interface; the repository also retains earlier C++ graph and GIS artifacts.
+Flask and React transit planner combining GTFS schedules, walking connections, schedule-aware routing, address geocoding, and road-route geometry for Merced County.
 
-## Technologies
+## 📊 GitHub Activity
 
-Python | C++ | JavaScript | SQL | FastAPI | Flask | React | SQLite | PostgreSQL | Triton | Mocha/Chai | GTFS
+<div align="center">
 
-## GitHub Activity
+<img src="./github-metrics.svg" alt="GitHub metrics generated by lowlighter/metrics" width="100%">
 
-<picture>
-  <img src="/github-metrics.svg" alt="GitHub activity, language, and contribution charts" width="100%">
-</picture>
+</div>
