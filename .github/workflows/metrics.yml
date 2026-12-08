@@ -35,31 +35,7 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-metrics.svg
-
-          base: header, activity, community, repositories, metadata
-          repositories_forks: no
-          repositories_affiliations: owner
-
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-
-          plugin_languages: yes
-          plugin_languages_limit: 8
-          plugin_languages_details: percentage
-          plugin_languages_sections: most-used
-
-          plugin_habits: yes
-          plugin_habits_days: 14
-          plugin_habits_from: 200
-          plugin_habits_charts: yes
-
-          plugin_stargazers: yes
-          plugin_stargazers_charts: yes
-
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: C
-
-          plugin_topics: yes
-          plugin_topics_limit: 12
-          plugin_topics_mode: mastered
+          base: ""
+          plugin_notable: yes
+          plugin_notable_types: pull_request,issue
+          plugin_notable_from: organization
