@@ -5,7 +5,3 @@ Currently building [CatTracks](https://github.com/suchithgali/CatTracksWebsite),
 Writing: [Implementing video inference for Unsloth AI](https://www.linkedin.com/pulse/implementing-video-inference-unsloth-ai-suchith-gali-cev8c/).
 
 [LinkedIn](https://www.linkedin.com/in/suchith-gali/)
-
-## Open-source contributions
-
-<img src="./github-metrics.svg" alt="Notable open-source contributions" width="100%">
