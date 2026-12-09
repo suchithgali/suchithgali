@@ -4,4 +4,3 @@ Currently building a moon landing simulator for the Artmeis Lunar mission. Previ
 
 Writing: [Implementing video inference for Unsloth AI](https://www.linkedin.com/pulse/implementing-video-inference-unsloth-ai-suchith-gali-cev8c/).
 
-[LinkedIn](https://www.linkedin.com/in/suchith-gali/)
